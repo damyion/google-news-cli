@@ -1,0 +1,28 @@
+{
+  "name": "google-news-cli",
+  "version": "1.0.0",
+  "description": "Get latest news from Google News directly in your terminal.",
+  "type": "module",
+  "bin": {
+    "google-news": "./bin/google-news.js"
+  },
+  "scripts": {
+    "start": "node ./bin/google-news.js"
+  },
+  "keywords": [
+    "google",
+    "news",
+    "cli",
+    "rss"
+  ],
+  "author": "Antigravity",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^11.1.0",
+    "open": "^10.1.0",
+    "ora": "^7.0.1",
+    "prompts": "^2.4.2",
+    "rss-parser": "^3.13.0"
+  }
+}
